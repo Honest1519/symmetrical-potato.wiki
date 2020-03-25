@@ -3,7 +3,7 @@
 
 Hey guys, here's what our **wiki** looks like thus far! 
 
-I don't have much to put here, but there is a unity project already done, so if you wanna do work there, ***please create your own branch, I'm begging you.***
+I don't have much to put here, but there is a empty unity project already done, so if you wanna do work there, ***please create your own branch, I'm begging you.***
 
 <details>
 <summary>Little disclaimer</summary>
